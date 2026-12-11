@@ -1,0 +1,6 @@
+.git
+.gitignore
+node_modules
+*.log
+PUBLISH_AND_PR_KIT.md
+test
