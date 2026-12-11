@@ -1,0 +1,50 @@
+{
+  "name": "filzra-compliance-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for FinTech & Document QA: ICAO 9303 MRZ validation (TD1/TD2/TD3), ISO 13616 IBAN MOD-97 & SWIFT/BIC checks, bank statement balance reconciliation, and 300DPI layout/POA freshness validation.",
+  "mcpName": "io.github.filzra/filzra-compliance-mcp",
+  "main": "src/validators.js",
+  "bin": {
+    "filzra-compliance-mcp": "src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "icao-9303",
+    "mrz",
+    "mrz-validator",
+    "iban",
+    "swift",
+    "bic",
+    "fintech",
+    "compliance",
+    "kyc",
+    "bank-statement",
+    "ocr-qa",
+    "filzra"
+  ],
+  "homepage": "https://www.filzra.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/filzra/filzra-compliance-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/filzra/filzra-compliance-mcp/issues"
+  },
+  "author": "Filzra Tools <https://www.filzra.com/tools/>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
