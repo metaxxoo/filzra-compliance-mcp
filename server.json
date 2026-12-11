@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.filzra/filzra-compliance-mcp",
+  "name": "io.github.metaxxoo/filzra-compliance-mcp",
   "description": "Zero-dependency MCP server for ICAO 9303 MRZ validation (TD1/TD2/TD3), ISO 13616 IBAN MOD-97 & SWIFT/BIC verification, bank statement balance reconciliation, and 300DPI document layout/POA freshness QA.",
   "status": "active",
   "repository": {
-    "url": "https://github.com/filzra/filzra-compliance-mcp",
+    "url": "https://github.com/metaxxoo/filzra-compliance-mcp",
     "source": "github"
   },
   "version": "1.0.0",
